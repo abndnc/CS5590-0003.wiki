@@ -10,6 +10,9 @@ After creating the repository, I made a clone to my local repository, did necess
 
 <a href="https://ibb.co/vkpp2cV"><img src="https://i.ibb.co/BBbb8fc/Sync-Repository.png" alt="Sync-Repository" border="0"></a>
 
+Then, I created my very first HTML file by using WebStorm and saved it in the Source folder.
+
+<a href="https://ibb.co/1XvT2WF"><img src="https://i.ibb.co/fN1H0wj/Screenshot-283.png" alt="Screenshot-283" border="0"></a>
 
 
 
