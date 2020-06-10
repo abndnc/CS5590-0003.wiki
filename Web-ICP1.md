@@ -14,6 +14,18 @@ Then, I created my very first HTML file by using WebStorm and saved it in the So
 
 <a href="https://ibb.co/1XvT2WF"><img src="https://i.ibb.co/fN1H0wj/Screenshot-283.png" alt="Screenshot-283" border="0"></a>
 
+The README text was also modified on the main page of this repository.
+
+This repository https://github.com/angular/angular is forked to my original main page for the practice of using Github features.
+
+Also, I made a test branch and create a PullRequest folder in the new branch so that I could make a pull request to the master branch.
+
+An issue and comment were added to indicate that there was an update from test branch to the master.
+
+And lastly, everything was sync and that is what I have so far on this repository.
+
+
+
 
 
 
