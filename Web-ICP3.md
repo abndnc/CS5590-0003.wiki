@@ -41,15 +41,17 @@ g.Two colored squares and their respective hexadecimal numbers are given on the 
 h.They are not a part of the final page that we build. Make the page as close as possible to the mockup. You can use your images, though.
 
 Implementation:
-After getting all the necessary files and opening the html, I started with having Bootstrap imported inside the head tag. The font I decided to use was Lato. Inside the first row, my name (xs 1), picture and designation (xs 11)were included.
+After getting all the necessary files and opening the html, I started with having Bootstrap imported inside the head tag so that the page would become responsive everytime I modify the size of the page. The font I decided to use was Lato. Inside the first row, my name (xs 1), picture and designation (xs 11)were included.
 
 <a href="https://ibb.co/dmm5K3D"><img src="https://i.ibb.co/PDD6Cbg/code3.png" alt="code3" border="0"></a>
 
-Then, a wall paper was filled out the next row (sm 12 px) with the words "Featured Work" underneath it in different row. Next was the images session with four pictures placed in four column (sm 3 each). Lastly, the link session had the same format with the images' session, representing the four link of my Github repositories.
+Then, a wall paper was filled out the next row (sm 12 px) with the words "Featured Work" underneath it in different row. Next was the images session with four responsive pictures placed in four column (sm 3 each). Lastly, the link session had the same format with the images' session, representing the four link of my Github repositories.
 
 <a href="https://ibb.co/r6bkDqP"><img src="https://i.ibb.co/gTvykQ1/code1.png" alt="code1" border="0"></a>
 
 <a href="https://ibb.co/34PJBDL"><img src="https://i.ibb.co/k5PdQRW/code2.png" alt="code2" border="0"></a>
+
+Responsive page
 
 <a href="https://ibb.co/FX8c2Sz"><img src="https://i.ibb.co/pQ4Nctd/output1.png" alt="output1" border="0"></a>
 
