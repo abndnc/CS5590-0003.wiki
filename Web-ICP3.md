@@ -1,4 +1,4 @@
-1. Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors)
+1.Rock-Paper-Scissors(https://en.wikipedia.org/wiki/Rock–paper–scissors)
 
 a.Build the game of rock paper scissors using JavaScript
 
@@ -22,3 +22,35 @@ The javascript decided how the page interacted. Based on what users click, a val
 <a href="https://ibb.co/hyHpYbM"><img src="https://i.ibb.co/HVYmh62/output1.png" alt="output1" border="0"></a>
 
 <a href="https://ibb.co/56qJW5p"><img src="https://i.ibb.co/QfsxF6S/output2.png" alt="output2" border="0"></a> 
+
+2. RWD Task
+a.Create a page that looks like the below mockup
+
+b.Download the starter code from here
+
+c.Follow the TO DO instructions in the 'input.html' file
+
+d.Make the page responsive and check its responsiveness as the screen size increases or decreases
+
+e.The font in the mockup looks different from what we have in the code now
+
+f.Find the closest possible font to the one in the mockup and replace the existing font with it(Hint: Visit https://fonts.google.com/and look for "Play", "Rambla", "Lato", "Orbitron". One of them might be the font we need!)
+
+g.Two colored squares and their respective hexadecimal numbers are given on the left side serve as only a reference for the colors used for the text content in the mockup
+
+h.They are not a part of the final page that we build. Make the page as close as possible to the mockup. You can use your images, though.
+
+Implementation:
+After getting all the necessary files and opening the html, I started with having Bootstrap imported inside the head tag. The font I decided to use was Lato. Inside the first row, my name (xs 1), picture and designation (xs 11)were included.
+
+<a href="https://ibb.co/dmm5K3D"><img src="https://i.ibb.co/PDD6Cbg/code3.png" alt="code3" border="0"></a>
+
+Then, a wall paper was filled out the next row (sm 12 px) with the words "Featured Work" underneath it in different row. Next was the images session with four pictures placed in four column (sm 3 each). Lastly, the link session had the same format with the images' session, representing the four link of my Github repositories.
+
+<a href="https://ibb.co/r6bkDqP"><img src="https://i.ibb.co/gTvykQ1/code1.png" alt="code1" border="0"></a>
+
+<a href="https://ibb.co/34PJBDL"><img src="https://i.ibb.co/k5PdQRW/code2.png" alt="code2" border="0"></a>
+
+<a href="https://ibb.co/FX8c2Sz"><img src="https://i.ibb.co/pQ4Nctd/output1.png" alt="output1" border="0"></a>
+
+<a href="https://ibb.co/WFHMSZQ"><img src="https://i.ibb.co/CvwYxgq/output2.png" alt="output2" border="0"></a>
