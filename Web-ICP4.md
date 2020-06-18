@@ -18,5 +18,26 @@ Implementation: For the upDate function, it changes the url for the background i
 
 <a href="https://ibb.co/W2GPtNZ"><img src="https://i.ibb.co/vjVQYCp/output2.png" alt="output2" border="0"></a> 
 
+2.GitHub User Finder:
 
+Create an app which makes the call to the GitHub API (https://api.github.com/) and displays the following user's account details when any user searched by user name
 
+•Name of the user
+
+•The ID of the user
+
+•Profile picture
+
+•Link to the user's account
+
+Note:There is no limit on details and creativity. You can add as many details as you can and create an attractive and interactive web page.
+
+Implementation: In the javascript, the getGithubInfo function is used to make an instance of XMLMHttpRequest class and send a GET request using it. If the response is successful, showUser function will be called to set the content of h2 and two div elements in the div 'profile' with the user content. Otherwise, noSuchUser is called indicating that there is no such user to be displayed. After getting the input from user, the text box will be reset and the input will be put in function getGithubInfo. The html file is also modified in div so that the page can display the necessary information.
+
+<a href="https://ibb.co/7YpgFkr"><img src="https://i.ibb.co/SsmQpfV/js1.png" alt="js1" border="0"></a>
+
+<a href="https://ibb.co/LJywDwV"><img src="https://i.ibb.co/SdgTDTF/js2.png" alt="js2" border="0"></a>
+
+<a href="https://ibb.co/Rp68zKW"><img src="https://i.ibb.co/FbYpg1t/html.png" alt="html" border="0"></a>
+
+<a href="https://ibb.co/Vtp5txJ"><img src="https://i.ibb.co/g3Fh3dm/output.png" alt="output" border="0"></a>
