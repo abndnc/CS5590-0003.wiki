@@ -34,10 +34,12 @@ Note:There is no limit on details and creativity. You can add as many details as
 
 Implementation: In the javascript, the getGithubInfo function is used to make an instance of XMLMHttpRequest class and send a GET request using it. If the response is successful, showUser function will be called to set the content of h2 and two div elements in the div 'profile' with the user content. Otherwise, noSuchUser is called indicating that there is no such user to be displayed. After getting the input from user, the text box will be reset and the input will be put in function getGithubInfo. The html file is also modified in div so that the page can display the necessary information.
 
-<a href="https://ibb.co/7YpgFkr"><img src="https://i.ibb.co/SsmQpfV/js1.png" alt="js1" border="0"></a>
+<a href="https://ibb.co/nBZt5z3"><img src="https://i.ibb.co/42935Ps/Screenshot-435.png" alt="Screenshot-435" border="0"></a>
 
-<a href="https://ibb.co/LJywDwV"><img src="https://i.ibb.co/SdgTDTF/js2.png" alt="js2" border="0"></a>
+<a href="https://ibb.co/ws2vJwq"><img src="https://i.ibb.co/ySx3hYC/Screenshot-436.png" alt="Screenshot-436" border="0"></a>
 
-<a href="https://ibb.co/Rp68zKW"><img src="https://i.ibb.co/FbYpg1t/html.png" alt="html" border="0"></a>
+<a href="https://ibb.co/gdTmyMr"><img src="https://i.ibb.co/BGZcLVf/Screenshot-437.png" alt="Screenshot-437" border="0"></a>
 
-<a href="https://ibb.co/Vtp5txJ"><img src="https://i.ibb.co/g3Fh3dm/output.png" alt="output" border="0"></a>
+<a href="https://ibb.co/mGbcbwS"><img src="https://i.ibb.co/xDX7X03/Screenshot-438.png" alt="Screenshot-438" border="0"></a>
+
+<a href="https://ibb.co/XzjC6js"><img src="https://i.ibb.co/304CV4N/Screenshot-439.png" alt="Screenshot-439" border="0"></a>
