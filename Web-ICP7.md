@@ -14,13 +14,6 @@ In Class Programming (ICP):In the above use case, implement update and delete fu
 
 Implementation: To finish the back-end, two additional functions, update book(allow users to edit the book information) and delete book(allow users to delete the book information from the list), were added into router book.js.
 
-<a href="https://ibb.co/SwfgvX1"><img src="https://i.ibb.co/nMPyksV/Screenshot-497.png" alt="Screenshot-497" border="0"></a>
-
-<a href="https://ibb.co/yg4HtCp"><img src="https://i.ibb.co/F8HR21X/Screenshot-498.png" alt="Screenshot-498" border="0"></a>
-
-<a href="https://ibb.co/9vc2snD"><img src="https://i.ibb.co/TTYRmcf/Screenshot-499.png" alt="Screenshot-499" border="0"></a>
-
-<a href="https://ibb.co/vXGnhk0"><img src="https://i.ibb.co/Dry2YQ0/Screenshot-500.png" alt="Screenshot-500" border="0"></a>
 
 <a href="https://ibb.co/52kqcfS"><img src="https://i.ibb.co/KmDCy3f/Screenshot-501.png" alt="Screenshot-501" border="0"></a>
 
