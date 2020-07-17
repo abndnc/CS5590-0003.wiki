@@ -14,7 +14,7 @@ c.Reference: https://developers.google.com/maps/documentation/android-api/curren
 
 Implementation:
 
-Task 1: To get current location of the user, requestLocationUpdates was used to get latitude and longitude values. I think because that I were using simulator, the function returned Google company address instead.
+Task 1: To get current location of the user, requestLocationUpdates was used to get latitude and longitude values. I think because that I were using simulator, the function returned Google company address instead. Asking permission needed to be added or else the application only returned a Google Map without a location marked.
 
 ![](https://github.com/abndnc/CS5590-0003/blob/master/mobileICP4/pictures/task1.png)
 
