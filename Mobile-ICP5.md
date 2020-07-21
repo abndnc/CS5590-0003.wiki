@@ -38,14 +38,14 @@ SQLite: deleteDB in EmployerActivity was implemented by using delete() method fr
 
 Firebase: For updateUser(), setValue was used to update the information as long as the text boxes were not empty after tapping update button. For deleteProfile(), getCurrentUser() method was used to mark the current user in activity and delete() method from FirebaseUser to remove that instance in the authentication database.
 
-https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(1).png
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(1).png)
 
-https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(2).png
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(2).png)
 
-https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(3).png
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(3).png)
 
-https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(4).png
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(4).png)
 
-https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(5).png
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(5).png)
 
-https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(6).png
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileICP5/pictures/Firebase%20(6).png)
