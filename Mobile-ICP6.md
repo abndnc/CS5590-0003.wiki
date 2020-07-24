@@ -35,3 +35,7 @@ Implementation: All of the dialogue activities are implemented in dialogue() fun
 ![](https://github.com/abndnc/CS5590-0003/blob/master/mobileICP6/pictures/8.png)
 
 ![](https://github.com/abndnc/CS5590-0003/blob/master/mobileICP6/pictures/9.png)
+
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileICP6/pictures/10.png)
+
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileICP6/pictures/11.png)
