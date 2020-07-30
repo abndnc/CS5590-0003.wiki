@@ -42,3 +42,24 @@ Login page for Spin the Bottle. User can register credentials or log in as per u
 Firebase is used for database backend. It also authenticates the login operation.
 
 ![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture5.png)
+
+MainActivity code for the different states of the bottle in the game.
+
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture7.png)
+
+Background and button layout for the app.
+
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture6.png)
+
+PokiAPI and YugiOhAPI are used for the app.
+
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture8.png)	
+
+![](https://github.com/abndnc/CS5590-0003/blob/master/mobileProject/pictures/Picture10.png)
+
+References: https://developer.android.com/reference 
+
+https://firebase.google.com/
+
+Conclusions: Although time consuming with simulators, projects such as these can be made reasonably well with a proficient grasp of database, coding, and team working elements. Even with a semester of class through ICPs, a decent mobile project can be designed. For future reference, more research on external APIs as productive ones that fit a project take some time to find.
+
